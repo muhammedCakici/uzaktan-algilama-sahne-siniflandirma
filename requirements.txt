@@ -1,5 +1,9 @@
 torch
 torchvision
+torchinfo
 numpy
 pandas
 scikit-learn
+matplotlib
+pillow
+split-folders
