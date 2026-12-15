@@ -1,0 +1,724 @@
+{
+ "test": {
+  "ucmerced/kendiModelim": {
+   "Accuracy": 0.4404761904761904,
+   "Precision": 0.4212098240022846,
+   "Recall": 0.4404761904761904,
+   "F1": 0.4048713423397028,
+   "Kappa": 0.4125
+  },
+  "ucmerced/resnet": {
+   "Accuracy": 0.919047619047619,
+   "Precision": 0.9259336497005476,
+   "Recall": 0.9190476190476192,
+   "F1": 0.9200094820551236,
+   "Kappa": 0.915
+  },
+  "ucmerced/efficientnet": {
+   "Accuracy": 0.9095238095238096,
+   "Precision": 0.9135773979980084,
+   "Recall": 0.9095238095238094,
+   "F1": 0.9091443804629208,
+   "Kappa": 0.905
+  },
+  "nwpu/kendiModelim": {
+   "Accuracy": 0.682,
+   "Precision": 0.6892208679769871,
+   "Recall": 0.682,
+   "F1": 0.6801457776414457,
+   "Kappa": 0.6747727272727273
+  },
+  "nwpu/resnet": {
+   "Accuracy": 0.8257777777777778,
+   "Precision": 0.8275406187598268,
+   "Recall": 0.8257777777777775,
+   "F1": 0.8254113083444555,
+   "Kappa": 0.8218181818181818
+  },
+  "nwpu/efficientnet": {
+   "Accuracy": 0.8333333333333334,
+   "Precision": 0.8357187356475069,
+   "Recall": 0.8333333333333334,
+   "F1": 0.8327849227207618,
+   "Kappa": 0.8295454545454545
+  }
+ },
+ "egitim": {
+  "ucmerced/kendiModelim": {
+   "en_iyi_epoch": 15,
+   "son_train_acc": 0.4409722222222222,
+   "son_valid_acc": 0.435515873015873,
+   "en_iyi_valid_acc": 0.435515873015873,
+   "en_iyi_valid_loss": 1.7120641810553414,
+   "sure_sn": 129.20882773399353,
+   "epoch_sure_sn": 8.613921848932902
+  },
+  "ucmerced/resnet": {
+   "en_iyi_epoch": 15,
+   "son_train_acc": 0.9745370370370371,
+   "son_valid_acc": 0.9563492063492064,
+   "en_iyi_valid_acc": 0.9563492063492064,
+   "en_iyi_valid_loss": 0.2069105782679149,
+   "sure_sn": 89.78624558448792,
+   "epoch_sure_sn": 5.985749705632528
+  },
+  "ucmerced/efficientnet": {
+   "en_iyi_epoch": 15,
+   "son_train_acc": 0.9541666666666667,
+   "son_valid_acc": 0.9513888888888888,
+   "en_iyi_valid_acc": 0.9513888888888888,
+   "en_iyi_valid_loss": 0.1673835232095034,
+   "sure_sn": 333.1576919555664,
+   "epoch_sure_sn": 22.21051279703776
+  },
+  "nwpu/kendiModelim": {
+   "en_iyi_epoch": 15,
+   "son_train_acc": 0.661196375739645,
+   "son_valid_acc": 0.6821691176470588,
+   "en_iyi_valid_acc": 0.6821691176470588,
+   "en_iyi_valid_loss": 1.0919129331322277,
+   "sure_sn": 1177.4347035884857,
+   "epoch_sure_sn": 78.49564690589905
+  },
+  "nwpu/resnet": {
+   "en_iyi_epoch": 13,
+   "son_train_acc": 0.8737980769230769,
+   "son_valid_acc": 0.8238970588235294,
+   "en_iyi_valid_acc": 0.8254901960784314,
+   "en_iyi_valid_loss": 0.5618069799726501,
+   "sure_sn": 1056.3862376213074,
+   "epoch_sure_sn": 70.42574917475382
+  },
+  "nwpu/efficientnet": {
+   "en_iyi_epoch": 15,
+   "son_train_acc": 0.8751386834319527,
+   "son_valid_acc": 0.8355392156862744,
+   "en_iyi_valid_acc": 0.8355392156862744,
+   "en_iyi_valid_loss": 0.5397214722107438,
+   "sure_sn": 1125.9807159900665,
+   "epoch_sure_sn": 75.06538106600443
+  }
+ },
+ "sinif": {
+  "ucmerced/kendiModelim": {
+   "en_zor": [
+    [
+     "overpass",
+     0.0
+    ],
+    [
+     "freeway",
+     0.0
+    ],
+    [
+     "intersection",
+     0.0
+    ],
+    [
+     "denseresidential",
+     0.16666666666666666
+    ],
+    [
+     "storagetanks",
+     0.19607843137254902
+    ],
+    [
+     "sparseresidential",
+     0.21052631578947367
+    ]
+   ],
+   "en_kolay": [
+    [
+     "chaparral",
+     0.9302325581395349
+    ],
+    [
+     "harbor",
+     0.8333333333333334
+    ],
+    [
+     "parkinglot",
+     0.7906976744186046
+    ],
+    [
+     "beach",
+     0.7547169811320755
+    ],
+    [
+     "forest",
+     0.65
+    ],
+    [
+     "golfcourse",
+     0.5
+    ]
+   ],
+   "en_cok_karisan": [
+    [
+     "denseresidential",
+     "buildings",
+     10
+    ],
+    [
+     "agricultural",
+     "golfcourse",
+     7
+    ],
+    [
+     "intersection",
+     "mediumresidential",
+     7
+    ],
+    [
+     "overpass",
+     "buildings",
+     6
+    ],
+    [
+     "overpass",
+     "storagetanks",
+     6
+    ],
+    [
+     "baseballdiamond",
+     "golfcourse",
+     5
+    ],
+    [
+     "mediumresidential",
+     "buildings",
+     5
+    ],
+    [
+     "mobilehomepark",
+     "buildings",
+     5
+    ]
+   ]
+  },
+  "ucmerced/resnet": {
+   "en_zor": [
+    [
+     "denseresidential",
+     0.6976744186046512
+    ],
+    [
+     "intersection",
+     0.7567567567567568
+    ],
+    [
+     "mediumresidential",
+     0.7619047619047619
+    ],
+    [
+     "sparseresidential",
+     0.8636363636363636
+    ],
+    [
+     "buildings",
+     0.8636363636363636
+    ],
+    [
+     "tenniscourt",
+     0.8888888888888888
+    ]
+   ],
+   "en_kolay": [
+    [
+     "harbor",
+     1.0
+    ],
+    [
+     "parkinglot",
+     1.0
+    ],
+    [
+     "airplane",
+     1.0
+    ],
+    [
+     "chaparral",
+     1.0
+    ],
+    [
+     "agricultural",
+     1.0
+    ],
+    [
+     "storagetanks",
+     0.975609756097561
+    ]
+   ],
+   "en_cok_karisan": [
+    [
+     "denseresidential",
+     "mediumresidential",
+     4
+    ],
+    [
+     "intersection",
+     "buildings",
+     4
+    ],
+    [
+     "mediumresidential",
+     "denseresidential",
+     4
+    ],
+    [
+     "intersection",
+     "mediumresidential",
+     2
+    ],
+    [
+     "mobilehomepark",
+     "denseresidential",
+     2
+    ],
+    [
+     "overpass",
+     "intersection",
+     2
+    ],
+    [
+     "river",
+     "forest",
+     2
+    ],
+    [
+     "tenniscourt",
+     "sparseresidential",
+     2
+    ]
+   ]
+  },
+  "ucmerced/efficientnet": {
+   "en_zor": [
+    [
+     "denseresidential",
+     0.7368421052631579
+    ],
+    [
+     "intersection",
+     0.8
+    ],
+    [
+     "river",
+     0.8205128205128205
+    ],
+    [
+     "mediumresidential",
+     0.8292682926829268
+    ],
+    [
+     "sparseresidential",
+     0.8636363636363636
+    ],
+    [
+     "overpass",
+     0.8648648648648649
+    ]
+   ],
+   "en_kolay": [
+    [
+     "harbor",
+     1.0
+    ],
+    [
+     "parkinglot",
+     1.0
+    ],
+    [
+     "chaparral",
+     1.0
+    ],
+    [
+     "agricultural",
+     1.0
+    ],
+    [
+     "beach",
+     0.975609756097561
+    ],
+    [
+     "storagetanks",
+     0.9743589743589743
+    ]
+   ],
+   "en_cok_karisan": [
+    [
+     "mediumresidential",
+     "denseresidential",
+     3
+    ],
+    [
+     "airplane",
+     "runway",
+     2
+    ],
+    [
+     "denseresidential",
+     "mediumresidential",
+     2
+    ],
+    [
+     "denseresidential",
+     "intersection",
+     2
+    ],
+    [
+     "golfcourse",
+     "river",
+     2
+    ],
+    [
+     "intersection",
+     "tenniscourt",
+     2
+    ],
+    [
+     "intersection",
+     "buildings",
+     2
+    ],
+    [
+     "overpass",
+     "freeway",
+     2
+    ]
+   ]
+  },
+  "nwpu/kendiModelim": {
+   "en_zor": [
+    [
+     "roundabout",
+     0.3225806451612903
+    ],
+    [
+     "palace",
+     0.34196891191709844
+    ],
+    [
+     "stadium",
+     0.4195121951219512
+    ],
+    [
+     "freeway",
+     0.4321608040201005
+    ],
+    [
+     "railway_station",
+     0.45
+    ],
+    [
+     "intersection",
+     0.4550898203592814
+    ]
+   ],
+   "en_kolay": [
+    [
+     "sea_ice",
+     0.964824120603015
+    ],
+    [
+     "chaparral",
+     0.9587628865979382
+    ],
+    [
+     "forest",
+     0.9441624365482234
+    ],
+    [
+     "harbor",
+     0.9170731707317074
+    ],
+    [
+     "snowberg",
+     0.9170731707317074
+    ],
+    [
+     "cloud",
+     0.8857142857142857
+    ]
+   ],
+   "en_cok_karisan": [
+    [
+     "rectangular_farmland",
+     "circular_farmland",
+     21
+    ],
+    [
+     "intersection",
+     "parking_lot",
+     16
+    ],
+    [
+     "overpass",
+     "freeway",
+     15
+    ],
+    [
+     "palace",
+     "church",
+     15
+    ],
+    [
+     "stadium",
+     "palace",
+     14
+    ],
+    [
+     "freeway",
+     "overpass",
+     13
+    ],
+    [
+     "ground_track_field",
+     "baseball_diamond",
+     13
+    ],
+    [
+     "lake",
+     "river",
+     13
+    ]
+   ]
+  },
+  "nwpu/resnet": {
+   "en_zor": [
+    [
+     "palace",
+     0.6043956043956044
+    ],
+    [
+     "tennis_court",
+     0.66
+    ],
+    [
+     "freeway",
+     0.6666666666666666
+    ],
+    [
+     "commercial_area",
+     0.6729857819905213
+    ],
+    [
+     "intersection",
+     0.6792452830188679
+    ],
+    [
+     "railway",
+     0.6842105263157895
+    ]
+   ],
+   "en_kolay": [
+    [
+     "chaparral",
+     0.99
+    ],
+    [
+     "circular_farmland",
+     0.9797979797979798
+    ],
+    [
+     "sea_ice",
+     0.9651741293532339
+    ],
+    [
+     "snowberg",
+     0.9533678756476683
+    ],
+    [
+     "cloud",
+     0.9365853658536586
+    ],
+    [
+     "desert",
+     0.9090909090909091
+    ]
+   ],
+   "en_cok_karisan": [
+    [
+     "freeway",
+     "railway",
+     13
+    ],
+    [
+     "wetland",
+     "lake",
+     11
+    ],
+    [
+     "lake",
+     "wetland",
+     10
+    ],
+    [
+     "beach",
+     "island",
+     8
+    ],
+    [
+     "church",
+     "commercial_area",
+     8
+    ],
+    [
+     "mobile_home_park",
+     "medium_residential",
+     8
+    ],
+    [
+     "tennis_court",
+     "basketball_court",
+     8
+    ],
+    [
+     "basketball_court",
+     "tennis_court",
+     7
+    ]
+   ]
+  },
+  "nwpu/efficientnet": {
+   "en_zor": [
+    [
+     "tennis_court",
+     0.6440677966101694
+    ],
+    [
+     "palace",
+     0.6451612903225806
+    ],
+    [
+     "church",
+     0.6995073891625616
+    ],
+    [
+     "intersection",
+     0.7064220183486238
+    ],
+    [
+     "freeway",
+     0.7120418848167539
+    ],
+    [
+     "industrial_area",
+     0.7354260089686099
+    ]
+   ],
+   "en_kolay": [
+    [
+     "chaparral",
+     0.9797979797979798
+    ],
+    [
+     "circular_farmland",
+     0.9651741293532339
+    ],
+    [
+     "snowberg",
+     0.9411764705882353
+    ],
+    [
+     "sea_ice",
+     0.9405940594059405
+    ],
+    [
+     "forest",
+     0.9353233830845771
+    ],
+    [
+     "storage_tank",
+     0.934010152284264
+    ]
+   ],
+   "en_cok_karisan": [
+    [
+     "palace",
+     "church",
+     10
+    ],
+    [
+     "tennis_court",
+     "medium_residential",
+     10
+    ],
+    [
+     "wetland",
+     "lake",
+     10
+    ],
+    [
+     "church",
+     "commercial_area",
+     9
+    ],
+    [
+     "tennis_court",
+     "basketball_court",
+     9
+    ],
+    [
+     "church",
+     "palace",
+     8
+    ],
+    [
+     "airplane",
+     "runway",
+     7
+    ],
+    [
+     "commercial_area",
+     "industrial_area",
+     7
+    ]
+   ]
+  }
+ },
+ "parametre": {
+  "ucmerced": {
+   "kendiModelim": [
+    66933,
+    66933
+   ],
+   "resnet": [
+    11187285,
+    10773
+   ],
+   "efficientnet": [
+    4034449,
+    26901
+   ]
+  },
+  "nwpu": {
+   "kendiModelim": [
+    68493,
+    68493
+   ],
+   "resnet": [
+    11199597,
+    23085
+   ],
+   "efficientnet": [
+    4065193,
+    57645
+   ]
+  }
+ },
+ "kopya_kontrolu": {
+  "ucmerced": {
+   "egitim_test_ortak": 0,
+   "egitim_dogrulama_ortak": 210,
+   "dogrulama_test_ortak": 210,
+   "benzersiz_goruntu": 2100
+  },
+  "nwpu": {
+   "egitim_test_ortak": 1,
+   "egitim_dogrulama_ortak": 1,
+   "dogrulama_test_ortak": 1,
+   "benzersiz_goruntu": 31492
+  }
+ }
+}
